@@ -23,6 +23,9 @@ repositories {
 	mavenCentral()
 }
 
+// Test only: Spring Boot's managed Testcontainers can't talk to Docker 29+ (CI runners). Drop once Boot manages 1.21.4 or newer.
+ext['testcontainers.version'] = '1.21.4'
+
 dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-actuator'
 	implementation 'org.springframework.boot:spring-boot-starter-data-jdbc'

@@ -3,7 +3,7 @@
 [![Build & Test](https://github.com/majidkabir/Adous/actions/workflows/build-test.yaml/badge.svg)](https://github.com/majidkabir/Adous/actions/workflows/build-test.yaml)
 [![Docker Image Version](https://ghcr-badge.egpl.dev/majidkabir/adous/latest_tag?label=Docker&color=blue)](https://ghcr.io/majidkabir/adous)
 [![Java](https://img.shields.io/badge/Java-25-orange.svg)](https://adoptium.net/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
 
 > **Database as Code for SQL Server** – Synchronize SQL Server schemas with Git through bidirectional, dependency-aware synchronization. Export canonical DDL to version control and apply changes deterministically with intelligent ordering and safe table evolution.
 
